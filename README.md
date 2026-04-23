@@ -1,2 +1,2 @@
 # crypto_tracker
-This is a dummy project
+This is a dummy project for crypto tracker
